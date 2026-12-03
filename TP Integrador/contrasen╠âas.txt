@@ -1,0 +1,8 @@
+BILLETERA VIRTUAL - CONTRASEÑAS EN TEXTO PLANO
+
+juan_perez -- Juan2025!
+maria_gomez -- Maria2025#
+lucas_fernandez -- Lucas2025$
+ana_lopez -- AnaLopez1@
+admin_root -- AdminRoot1!
+admin_sistema -- AdminSis2#
